@@ -3,8 +3,8 @@
 Can the sensors in a phone tell what you are doing? We trained machine learning and deep learning models to recognise everyday activities, then tested them on our own Apple Fitness data.
 
 **View everything in the browser (no download needed):**
-- **Notebook with all code and results:** [Kaggle notebook](https://www.kaggle.com/code/abdullahmubashir/iot-portfolio-group-18)
-- **Datasets as tables:** [Kaggle dataset](https://www.kaggle.com/datasets/abdullahmubashir/iot-portfolio-group-18-data)
+- **Notebook with all code and results:** [Kaggle notebook](https://www.kaggle.com/code/yanuix/iot-portfolio-group-18-member-03)
+- **Datasets as tables:** [Kaggle dataset](https://www.kaggle.com/datasets/yanuix/iot-portfolio-group-18-data-member-03)
 
 ## Folders
 
